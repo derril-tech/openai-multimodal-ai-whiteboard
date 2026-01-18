@@ -1,8 +1,6 @@
 # 🎨 Multimodal AI Whiteboard
 **Powered by OpenAI + Real-time Collaboration**
 
-🌐 **[View Live Application](https://openai-multimodal-ai-whiteboard-web.vercel.app)**
-
 > **Transform freeform drawings into structured artifacts. Draw shapes, collaborate in real-time, and watch AI recognize workflows, UML diagrams, and database schemas—turning sketches into Mermaid code, JSON schemas, and documentation.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -219,8 +217,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-
-[Live Demo](https://openai-multimodal-ai-whiteboard-web.vercel.app
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/your-username)
 
